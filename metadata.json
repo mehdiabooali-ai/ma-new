@@ -1,0 +1,6 @@
+{
+  "name": "یادآور اقساط",
+  "description": "مدیریت اقساط ماهانه با تاریخ هجری شمسی، یادآوری سررسید و ویجت صفحه اصلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">یادآور اقساط</string>
+    <string name="notification_channel_name">یادآوری سررسید اقساط</string>
+    <string name="notification_channel_description">اعلان یادآوری یک روز قبل از سررسید اقساط ساعت ۹ صبح</string>
+    <string name="notification_title">یادآوری سررسید قسط</string>
+    <string name="widget_description">نمایش سه قسط پرداخت‌نشده با نزدیک‌ترین سررسید به تاریخ شمسی</string>
+    <string name="widget_empty_message">قسط پرداخت‌نشده‌ای وجود ندارد.\nبرای ثبت قسط جدید لمس کنید.</string>
+    <string name="widget_badge_all_paid">همه پرداخت شد</string>
+    <string name="widget_badge_count">%1$s پیش‌رو</string>
+    <string name="first_installment_title">ثبت اولین قسط</string>
+    <string name="add_installment_title">ثبت قسط جدید</string>
+    <string name="add_installment_cta">+ افزودن قسط</string>
+    <string name="add_widget_cta">افزودن ویجت به صفحه اصلی</string>
+    <string name="mark_paid_cta">پرداخت شد</string>
+    <string name="mark_unpaid_cta">بازگرداندن به پرداخت‌نشده</string>
+    <string name="field_installment_name">نام قسط</string>
+    <string name="field_installment_amount">مبلغ هر قسط (تومان)</string>
+    <string name="field_first_due_date">تاریخ اولین سررسید</string>
+    <string name="field_total_count">تعداد کل اقساط</string>
+    <string name="save_installment_cta">ذخیره و زمان‌بندی یادآوری</string>
+    <string name="manual_widget_guide_title">راهنمای افزودن دستی ویجت</string>
+    <string name="manual_widget_guide_body">لانچر گوشی شما افزودن مستقیم ویجت را پشتیبانی نمی‌کند. برای افزودن ویجت:\n\n۱. روی فضای خالی صفحه اصلی گوشی انگشت خود را نگه دارید.\n۲. گزینه «ویجت‌ها» (Widgets) را انتخاب کنید.\n۳. ویجت «یادآور اقساط» را پیدا کرده و به صفحه اصلی بکشید.</string>
+    <string name="understood_cta">متوجه شدم</string>
+</resources>
